@@ -1,3 +1,4 @@
 One hour : coding practice.
 30 minute: English practice
 One minute : Computer Networkling
+One  hour : Create new  GitHub repostory and push the code on it
