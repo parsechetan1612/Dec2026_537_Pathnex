@@ -1,0 +1,3 @@
+4 Hour : Rewatched the Docker and kubernetes video and try to implement
+1 Hour : English practice
+30 Minute : Coding Pratice
